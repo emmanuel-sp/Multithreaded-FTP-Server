@@ -15,7 +15,7 @@
 #include <set>
 
 
-#define SERVER_IP "128.192.101.137"
+#define SERVER_IP "127.0.0.1"
 #define CURSOR_SAVE "\033[s"    // Save cursor position
 #define CURSOR_RESTORE "\033[u" // Restore saved cursor position
 #define CLEAR_LINE "\033[K"     // Clear the line from cursor to end

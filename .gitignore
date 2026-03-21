@@ -1,0 +1,14 @@
+# Compiled binaries
+myftpserver
+myftp
+test
+
+# Object files
+*.o
+
+# OS files
+.DS_Store
+.vscode/
+
+# Temp files
+*.temp

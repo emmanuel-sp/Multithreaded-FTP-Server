@@ -1,6 +1,6 @@
 # Compiler settings
 CXX = g++
-CXXFLAGS = -Wall -g -pthread -gdwarf-4
+CXXFLAGS = -std=c++20 -Wall -g -pthread
 
 # Executable names
 SERVER_TARGET = myftpserver
@@ -32,9 +32,3 @@ $(CLIENT_TARGET): $(CLIENT_OBJS)
 # Clean up target
 clean:
 	rm -f $(SERVER_TARGET) $(CLIENT_TARGET) $(SERVER_OBJS) $(CLIENT_OBJS)
-
-cleanout:
-	rm -f $(SERVER_OBJS) $(CLIENT_OBJS)
-
-test:
-	$(CXX) $(CXXFLAGS) test.cpp -o test

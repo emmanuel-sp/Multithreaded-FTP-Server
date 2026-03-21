@@ -14,7 +14,7 @@
 #include "threadpool.cpp"
 #include <set>
 
-#define SERVER_IP "128.192.101.137"
+#define SERVER_IP "127.0.0.1"
 #define BUF_SIZE 512
 #define CHUNK_SIZE 256
 #define MAIN_SIZE 4096 * 2
